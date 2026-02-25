@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Horizon Bank</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding-bottom: 20px;
+        }
+
+        .header {
+            background: #0000ff;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+        }
+
+        .bank-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            background: white;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #0000ff;
+            font-size: 18px;
+        }
+
+        .bank-name {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 12px;
+            font-size: 22px;
+        }
+
+        .header-icons span {
+            cursor: pointer;
+        }
+
+        .account-card {
+            background: white;
+            margin: 15px 12px;
+            padding: 18px 15px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .account-type {
+            font-size: 11px;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 3px;
+        }
+
+        .account-number {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 12px;
+        }
+
+        .balance {
+            font-size: 36px;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 4px;
+        }
+
+        .balance-label {
+            font-size: 13px;
+            color: #00c853;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+
+        .action-btn {
+            flex: 1;
+            background: #0000ff;
+            color: white;
+            border: none;
+            padding: 10px 8px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .recent-activity {
+            font-size: 15px;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 12px;
+        }
+
+        .transaction-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .transaction-item:last-child {
+            border-bottom: none;
+        }
+
+        .transaction-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 3px;
+        }
+
+        .transaction-date {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 5px;
+        }
+
+        .transaction-amount {
+            font-size: 15px;
+            font-weight: bold;
+            float: right;
+            margin-top: -38px;
+        }
+
+        .amount-negative {
+            color: #ff3b30;
+        }
+
+        .amount-positive {
+            color: #00c853;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="bank-logo">
+            <div class="logo-icon">H</div>
+            <div class="bank-name">Horizon Bank</div>
+        </div>
+        <div class="header-icons">
+            <span onclick="location.reload()">🔄</span>
+            <span>☰</span>
+        </div>
+    </div>
+
+    <div class="account-card">
+        <div class="account-type">PREMIUM CHECKING</div>
+        <div class="account-number">****8190</div>
+        <div class="balance">$29,498.37</div>
+        <div class="balance-label">Available balance</div>
+
+        <div class="action-buttons">
+            <button class="action-btn">Send</button>
+            <button class="action-btn">Deposit</button>
+            <button class="action-btn">Pay</button>
+            <button class="action-btn">More</button>
+        </div>
+
+        <div class="recent-activity">Recent Activity</div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">EMERGENCY DEBT RELIEF<br>PROGRAM</div>
+            <div class="transaction-date">Feb 23, 2024</div>
+            <div class="transaction-amount amount-positive">+$27,518.78</div>
+        </div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">HOOTERS CLEARWATER FL</div>
+            <div class="transaction-date">Feb 23, 2024</div>
+            <div class="transaction-amount amount-negative">-$454.90</div>
+        </div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">AMAZON.COM+RT8KL9P2</div>
+            <div class="transaction-date">Feb 23, 2024</div>
+            <div class="transaction-amount amount-negative">-$28.99</div>
+        </div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">SHELL OIL 57442890</div>
+            <div class="transaction-date">Feb 23, 2024</div>
+            <div class="transaction-amount amount-negative">-$67.82</div>
+        </div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">DIRECT DEPOSIT WALMART</div>
+            <div class="transaction-date">Feb 22, 2024</div>
+            <div class="transaction-amount amount-positive">+$1,245.82</div>
+        </div>
+
+        <div class="transaction-item">
+            <div class="transaction-name">PUBLIX SUPER MAR#485</div>
+            <div class="transaction-date">Feb 22, 2024</div>
+            <div class="transaction-amount amount-negative">-$123.45</div>
+        </div>
+    </div>
+</body>
+</html>
